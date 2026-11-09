@@ -995,5 +995,37 @@
     ],
     "audience": "需要在 agent 中快速产出可交付设计稿的产品、设计与开发人员",
     "tokenOptimized": false
+  },
+  "davila7/claude-code-templates": {
+    "zhIntro": "Claude Code 组件开源注册表与 CLI，一条命令即可安装 agents、commands、skills、hooks、MCP 等组件。",
+    "sellingPoints": [
+      "一条命令安装 Claude Code 各类组件",
+      "覆盖 agents、commands、skills、hooks、MCP 等",
+      "开源目录，可在线浏览与检索",
+      "提供文档、贡献指南与更新日志"
+    ],
+    "categories": [
+      "skills精选合集",
+      "AI基础设施与框架",
+      "开发辅助"
+    ],
+    "audience": "使用 Claude Code 并希望快速获取和安装扩展组件的开发者",
+    "tokenOptimized": false
+  },
+  "alchaincyf/nuwa-skill": {
+    "zhIntro": "女娲.skill 输入一个名字即可自动调研、提炼并验证任何人的思维方式，生成可运行的心智模型、决策启发式与表达DNA。",
+    "sellingPoints": [
+      "输入名字即可蒸馏任何人的思维",
+      "自动完成调研提炼验证全流程",
+      "提炼心智模型与决策启发式",
+      "兼容50+ Agent Skills 运行时",
+      "让乔布斯马斯克芒格为你打工"
+    ],
+    "categories": [
+      "AI基础设施与框架",
+      "多智能体协作"
+    ],
+    "audience": "想让名人或专家的思维方式为自己所用的 AI Agent 用户与开发者",
+    "tokenOptimized": false
   }
 }
