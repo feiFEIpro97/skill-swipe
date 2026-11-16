@@ -1027,5 +1027,51 @@
     ],
     "audience": "想让名人或专家的思维方式为自己所用的 AI Agent 用户与开发者",
     "tokenOptimized": false
+  },
+  "emilkowalski/skills": {
+    "zhIntro": "面向设计师与工程师的 AI 技能合集，帮助更快做出更好的界面动画与设计决策。",
+    "sellingPoints": [
+      "基于 Vercel、Linear 多年实战经验",
+      "纠正 AI 动画缓动与阴影等细节品味",
+      "提供安装命令与技能使用示例",
+      "强调领域专长放大 AI 效果"
+    ],
+    "categories": [
+      "skills精选合集",
+      "开发辅助"
+    ],
+    "audience": "希望提升界面动画与设计决策质量的设计师和前端工程师",
+    "tokenOptimized": false
+  },
+  "obsidianmd/obsidian-skills": {
+    "zhIntro": "Obsidian 官方推出的 Agent Skills 合集，让 Claude Code、Codex 等兼容 agent 学会使用 Obsidian CLI 及 Markdown、Bases、JSON Canvas 等开放格式。",
+    "sellingPoints": [
+      "遵循 Agent Skills 规范，兼容多种 agent",
+      "支持 Obsidian CLI 与 Markdown 等开放格式",
+      "提供 Claude Code、Codex、Cursor 多种安装方式",
+      "可通过 npx skills 一键安装"
+    ],
+    "categories": [
+      "文档与知识",
+      "skills精选合集"
+    ],
+    "audience": "使用 Obsidian 并希望让 AI agent 直接操作笔记库的用户",
+    "tokenOptimized": false
+  },
+  "Dave-London/Pare": {
+    "zhIntro": "Pare 为 AI 代理提供结构化、token 高效的 MCP 服务器，封装 git、npm、Docker 等开发工具，返回经过 schema 校验的 JSON。",
+    "sellingPoints": [
+      "返回 schema 校验的 JSON，替代原始终端文本",
+      "封装 git、npm、Docker、测试运行器等常用工具",
+      "消除 ANSI 转义码与平台格式差异干扰",
+      "面向 AI 代理优化，输出结构化且 token 高效",
+      "TypeScript 严格模式，MIT 开源"
+    ],
+    "categories": [
+      "开发辅助",
+      "AI基础设施与框架"
+    ],
+    "audience": "使用 Claude、Cursor 等 AI 编码工具并需要可靠工具调用的开发者",
+    "tokenOptimized": true
   }
 }
