@@ -1073,5 +1073,37 @@
     ],
     "audience": "使用 Claude、Cursor 等 AI 编码工具并需要可靠工具调用的开发者",
     "tokenOptimized": true
+  },
+  "mvanhorn/last30days-skill": {
+    "zhIntro": "一个AI智能体技能，可跨Reddit、X、YouTube、HN、Polymarket和网页研究任意话题，并综合生成有依据的摘要。",
+    "sellingPoints": [
+      "跨多个社交与预测平台检索话题",
+      "按点赞、喜欢和真实资金排序",
+      "自动综合生成有依据的摘要",
+      "支持Claude Code及50+技能宿主"
+    ],
+    "categories": [
+      "数据分析",
+      "自动化",
+      "其他"
+    ],
+    "audience": "需要快速调研网络热点与舆情的研究者、内容创作者和AI智能体用户。",
+    "tokenOptimized": false
+  },
+  "heygen-com/hyperframes": {
+    "zhIntro": "HeyGen 开源 AI 视频编辑器，用 HTML 编写画面并渲染为 MP4，支持编辑自有素材或借助 Claude Code、Codex 重制视频。",
+    "sellingPoints": [
+      "开源 AI 视频编辑器，可创建、编辑与重制视频",
+      "用 HTML 编写画面，直接渲染输出 MP4",
+      "支持编辑自有素材，也可重制任意视频",
+      "适配 Claude Code、Codex 等 AI 智能体",
+      "提供免费 Studio 应用，降低使用门槛"
+    ],
+    "categories": [
+      "内容创作",
+      "AI基础设施与框架"
+    ],
+    "audience": "适合需要借助 AI 智能体快速制作或重制视频的内容创作者与开发者",
+    "tokenOptimized": false
   }
 }
