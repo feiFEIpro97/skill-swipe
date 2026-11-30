@@ -1105,5 +1105,21 @@
     ],
     "audience": "适合需要借助 AI 智能体快速制作或重制视频的内容创作者与开发者",
     "tokenOptimized": false
+  },
+  "Domush/antigravity-plugin-context-mode": {
+    "zhIntro": "面向 Google Antigravity App 的本地插件，拦截终端命令、构建日志和大文件，减少90%以上上下文占用。",
+    "sellingPoints": [
+      "拦截终端命令与构建日志，避免刷屏",
+      "阻止超大文件涌入对话历史",
+      "每轮节省数千 token，防止智能体失忆",
+      "本地优先、零运行时依赖，免费使用",
+      "支持全局或按工作区一键安装"
+    ],
+    "categories": [
+      "开发辅助",
+      "AI基础设施与框架"
+    ],
+    "audience": "使用 Google Antigravity App 进行开发的 AI 编程用户",
+    "tokenOptimized": true
   }
 }
