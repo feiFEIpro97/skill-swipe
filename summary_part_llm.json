@@ -1121,5 +1121,53 @@
     ],
     "audience": "使用 Google Antigravity App 进行开发的 AI 编程用户",
     "tokenOptimized": true
+  },
+  "pleasedodisturb/awesome-llm-token-optimization": {
+    "zhIntro": "精选降低LLM token成本与提升生产效率的策略、工具、论文与资源清单。",
+    "sellingPoints": [
+      "覆盖提示缓存、批处理、模型路由等降本策略",
+      "宣称可削减80%-99%成本且不牺牲质量",
+      "汇总成本追踪工具与模型定价对比",
+      "收录学术论文与社区资源便于深入研究"
+    ],
+    "categories": [
+      "skills精选合集",
+      "AI基础设施与框架"
+    ],
+    "audience": "使用LLM构建生产应用、希望降低token成本的开发者与团队",
+    "tokenOptimized": true
+  },
+  "garrytan/gstack": {
+    "zhIntro": "gstack 为 Claude Code 等编码智能体提供代码审查、QA、破坏性命令防护和自带证据的 PR 流程，帮助可信地交付智能体编写的代码。",
+    "sellingPoints": [
+      "审查面板捕获 78.9% 植入缺陷，远超单次通读",
+      "内置破坏性命令防护，降低误操作风险",
+      "PR 自带证据，交付过程可追溯",
+      "模拟小型工程团队，覆盖评审到发布",
+      "免费且 MIT 开源，作者每日使用"
+    ],
+    "categories": [
+      "开发辅助",
+      "多智能体协作",
+      "安全与合规"
+    ],
+    "audience": "使用 Claude Code 或其他编码智能体、需要可信交付代码的开发者与团队",
+    "tokenOptimized": false
+  },
+  "elementalsouls/Claude-BugHunter": {
+    "zhIntro": "Claude-BugHunter 是面向漏洞挖掘与外部红队工作的 Claude Code 技能包，含 85 个技能与 16 个斜杠命令。",
+    "sellingPoints": [
+      "85个技能与16个斜杠命令开箱即用",
+      "681条公开报告模式覆盖24类漏洞",
+      "内置企业身份与基础设施攻击矩阵",
+      "集成Burp MCP与项目文件夹脚手架",
+      "经授权红队与公开靶场实战检验"
+    ],
+    "categories": [
+      "安全与合规",
+      "skills精选合集"
+    ],
+    "audience": "适合漏洞赏金猎人、应用安全研究员与授权红队操作人员使用。",
+    "tokenOptimized": false
   }
 }
